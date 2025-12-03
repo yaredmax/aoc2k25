@@ -1,8 +1,8 @@
 ﻿namespace AdventOfCode;
 
-public class Day10: Day
+public class Day10 : IDay
 {
-    public void Solution(string input)
+    public string Solution(string input)
     {
         throw new DayInProgressException();
     }

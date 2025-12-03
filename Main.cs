@@ -1,6 +1,10 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
+using System.Diagnostics;
+using System.Text;
 using AdventOfCode;
+
+Console.OutputEncoding = Encoding.UTF8;
 
 Console.WriteLine("\n\n");
 Console.WriteLine("----- Advent of Code 2025 -----");
@@ -13,8 +17,8 @@ do
     selectedDay = int.Parse(Console.ReadLine() ?? string.Empty);
 } while (selectedDay is < 1 or > 12);
 
-Day day;
-String input;
+IDay day;
+string input;
 switch (selectedDay)
 {
     case 1:
@@ -71,7 +75,11 @@ switch (selectedDay)
 
 try
 {
-    day.Solution(input);
+    var stopwatch = Stopwatch.StartNew();
+    var solution = day.Solution(input);
+    stopwatch.Stop();
+    Console.WriteLine(
+        $"Day {selectedDay} solution is \e[1m{solution}\e[0m. Completed in {stopwatch.ElapsedMilliseconds}ms");
 }
 catch (DayInProgressException e)
 {

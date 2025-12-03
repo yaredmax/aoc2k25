@@ -12,3 +12,14 @@ C:\Users\yared\RiderProjects\AdventOfCode\obj\Release\net9.0\refint\AdventOfCode
 C:\Users\yared\RiderProjects\AdventOfCode\obj\Release\net9.0\AdventOfCode.pdb
 C:\Users\yared\RiderProjects\AdventOfCode\obj\Release\net9.0\AdventOfCode.genruntimeconfig.cache
 C:\Users\yared\RiderProjects\AdventOfCode\obj\Release\net9.0\ref\AdventOfCode.dll
+C:\Users\yared\RiderProjects\AdventOfCode\obj\Release\net9.0\AdventOfCode.sourcelink.json
+C:\Users\yared\RiderProjects\AdventOfCode\bin\Release\net9.0\Inputs\day1.txt
+C:\Users\yared\RiderProjects\AdventOfCode\bin\Release\net9.0\Inputs\day2.txt
+C:\Users\yared\RiderProjects\AdventOfCode\bin\Release\net9.0\Inputs\day3.txt
+C:\Users\yared\RiderProjects\AdventOfCode\bin\Release\net9.0\Inputs\day4.txt
+C:\Users\yared\RiderProjects\AdventOfCode\bin\Release\net9.0\Inputs\day5.txt
+C:\Users\yared\RiderProjects\AdventOfCode\bin\Release\net9.0\Inputs\day6.txt
+C:\Users\yared\RiderProjects\AdventOfCode\bin\Release\net9.0\Inputs\day7.txt
+C:\Users\yared\RiderProjects\AdventOfCode\bin\Release\net9.0\Inputs\day8.txt
+C:\Users\yared\RiderProjects\AdventOfCode\bin\Release\net9.0\Inputs\day9.txt
+C:\Users\yared\RiderProjects\AdventOfCode\bin\Release\net9.0\Inputs\day10.txt

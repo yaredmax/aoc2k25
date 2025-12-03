@@ -1,6 +1,6 @@
 ﻿namespace AdventOfCode;
 
-public interface Day
+public interface IDay
 {
-    public abstract void Solution(string input);
+    public string Solution(string input);
 }
