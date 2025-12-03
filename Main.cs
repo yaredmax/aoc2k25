@@ -6,33 +6,72 @@ Console.WriteLine("\n\n");
 Console.WriteLine("----- Advent of Code 2025 -----");
 Console.WriteLine("\n\n");
 
-int input;
+int selectedDay;
 do
 {
     Console.WriteLine("Enter the day (1-12):");
-    input = int.Parse(Console.ReadLine() ?? string.Empty);
-} while (input is < 1 or > 12);
+    selectedDay = int.Parse(Console.ReadLine() ?? string.Empty);
+} while (selectedDay is < 1 or > 12);
 
-Day day = input switch
+Day day;
+String input;
+switch (selectedDay)
 {
-    1 => new Day1(),
-    2 => new Day2(),
-    3 => new Day3(),
-    4 => new Day4(),
-    5 => new Day5(),
-    6 => new Day6(),
-    7 => new Day7(),
-    8 => new Day8(),
-    9 => new Day9(),
-    10 => new Day10(),
-    11 => new Day11(),
-    12 => new Day12(),
-    _ => throw new Exception($"Day {input} not implemented")
-};
+    case 1:
+        day = new Day1();
+        input = File.ReadAllText("Inputs/day1.txt");
+        break;
+    case 2:
+        day = new Day2();
+        input = File.ReadAllText("Inputs/day2.txt");
+        break;
+    case 3:
+        day = new Day3();
+        input = File.ReadAllText("Inputs/day3.txt");
+        break;
+    case 4:
+        day = new Day4();
+        input = File.ReadAllText("Inputs/day4.txt");
+        break;
+    case 5:
+        day = new Day5();
+        input = File.ReadAllText("Inputs/day5.txt");
+        break;
+    case 6:
+        day = new Day6();
+        input = File.ReadAllText("Inputs/day6.txt");
+        break;
+    case 7:
+        day = new Day7();
+        input = File.ReadAllText("Inputs/day7.txt");
+        break;
+    case 8:
+        day = new Day8();
+        input = File.ReadAllText("Inputs/day8.txt");
+        break;
+    case 9:
+        day = new Day9();
+        input = File.ReadAllText("Inputs/day9.txt");
+        break;
+    case 10:
+        day = new Day10();
+        input = File.ReadAllText("Inputs/day10.txt");
+        break;
+    case 11:
+        day = new Day11();
+        input = File.ReadAllText("Inputs/day11.txt");
+        break;
+    case 12:
+        day = new Day12();
+        input = File.ReadAllText("Inputs/day12.txt");
+        break;
+    default:
+        throw new Exception($"Day {selectedDay} not implemented");
+}
 
 try
 {
-    day.Solution();
+    day.Solution(input);
 }
 catch (DayInProgressException e)
 {

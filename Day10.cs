@@ -2,7 +2,7 @@
 
 public class Day10: Day
 {
-    public void Solution()
+    public void Solution(string input)
     {
         throw new DayInProgressException();
     }

@@ -2,5 +2,5 @@
 
 public interface Day
 {
-    public abstract void Solution();
+    public abstract void Solution(string input);
 }
